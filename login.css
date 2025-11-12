@@ -1,0 +1,248 @@
+/* Mantiene coherencia con index.css y añade animación cautivadora */
+
+/* Fondo animado con blobs suaves */
+.login-bg {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    z-index: -1;
+    background: radial-gradient(1000px 600px at 10% 10%, rgba(61, 143, 255, 0.08), transparent 50%),
+                radial-gradient(800px 500px at 90% 20%, rgba(255, 153, 102, 0.06), transparent 50%),
+                linear-gradient(180deg, rgba(255, 153, 102, 0.06), rgba(255, 153, 102, 0.06));
+}
+
+.blob {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    filter: blur(40px);
+    opacity: 0.35;
+    border-radius: 50%;
+    animation: float 14s ease-in-out infinite;
+    will-change: transform;
+}
+.blob--1 { background: #3d8fff; top: 10%; left: -5%; animation-delay: 0s; }
+.blob--2 { background: #ff9966; top: 50%; right: -8%; animation-delay: 4s; }
+.blob--3 { background: #6ee7b7; bottom: -10%; left: 40%; animation-delay: 8s; }
+
+@keyframes float {
+    0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+    50%      { transform: translate3d(0, -12px, 0) scale(1.03); }
+}
+
+/* Hero de login */
+.hero--login {
+    min-height: calc(100vh - 160px);
+    display: grid;
+    align-items: center;
+    padding: 2rem 0 4rem;
+}
+
+.hero__copy h1 {
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    animation: riseIn 600ms ease-out both;
+}
+.hero__subtitle {
+    color: #ffffff;
+    margin-top: 0.5rem;
+    animation: fadeIn 900ms ease-out both;
+}
+
+@keyframes riseIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+/* Tarjeta del login: fondo más opaco, texto oscuro y mejor contraste */
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    margin-left: auto;
+    margin-right: 0;
+    background: rgba(61, 143, 255, 0.08), transparent 50%; /* más opaco para mejor contraste */
+    backdrop-filter: saturate(1.2) blur(8px);
+    border: 1px solid rgba(17, 24, 39, 0.08);
+    border-radius: 16px;
+    box-shadow: 0 20px 40px -20px rgba(17, 24, 39, 0.2), 0 4px 10px rgba(17, 24, 39, 0.06);
+    padding: 1.25rem;
+    animation: cardPop 520ms cubic-bezier(.21, 1.02, .73, 1) both;
+    transform-style: preserve-3d;
+    color: #ffffff; /* fuerza texto oscuro dentro de la card */
+    z-index: 1; /* asegurar encima del fondo animado */
+}
+
+/* Header de la card: centrar contenido y apilar logo + título */
+.login-card__header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: .35rem;
+    margin-bottom: .75rem;
+    text-align: center;
+}
+
+/* Marca interna usada en la card (logo + texto) */
+.login-card .footer__brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .25rem;
+    text-align: center;
+}
+
+/* Logo dentro de la tarjeta de login: centrado y un poco más grande */
+.login-card .logo__mark {
+    display: block;
+    margin: 0;
+    width: 88px; /* más grande */
+    height: auto;
+    object-fit: contain;
+}
+
+/* Texto de la marca dentro de la card */
+.login-card .logo__text {
+    display: block;
+    margin-top: 4px;
+    color: #000000;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+/* Título de la tarjeta */
+.login-card h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 0;
+    color: #ffffff;
+}
+
+/* Inputs y acciones */
+.form {
+    display: grid;
+    gap: .75rem;
+}
+.form__field label {
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: .25rem;
+    display: inline-block;
+}
+.form__field input {
+    width: 100%;
+    height: 42px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    padding: 0 .875rem;
+    font-size: .95rem;
+    transition: box-shadow 150ms ease, border-color 150ms ease, transform 150ms ease;
+    color: #ffffff;
+    background: #fff;
+}
+.form__field input:focus {
+    outline: none;
+    border-color: #3d8fff;
+    box-shadow: 0 0 0 4px rgba(61, 143, 255, 0.15);
+    transform: translateY(-1px);
+}
+.input-with-action {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: .5rem;
+}
+.ghost-action {
+    appearance: none;
+    background: transparent;
+    border: 1px solid #e5e7eb;
+    color: #ffffff;
+    padding: .5rem .6rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 150ms ease, transform 150ms ease, border-color 150ms ease;
+}
+.ghost-action:hover { background: #f9fafb; transform: translateY(-1px); border-color: #d1d5db; }
+
+.form__row {
+    display: flex;
+    align-items: center;
+    gap: .5rem 1rem;
+    flex-wrap: wrap;
+}
+.form__row--between { justify-content: space-between; }
+
+.checkbox {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    cursor: pointer;
+    user-select: none;
+}
+.checkbox input { width: 16px; height: 16px; }
+
+.btn--primary {
+    background: linear-gradient(90deg, #3d8fff, #5fb0ff);
+    border: none;
+    color: #ffffff;
+    transition: transform 120ms ease, box-shadow 200ms ease, filter 200ms ease;
+}
+.btn--primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 24px -12px rgba(61, 143, 255, 0.6);
+    filter: saturate(1.1);
+}
+.btn--full { width: 100%; }
+
+.form__status {
+    min-height: 20px;
+    font-size: .9rem;
+    margin-top: .25rem;
+}
+
+/* Estados y micro-animaciones */
+.login-card--shake { animation: shake 420ms cubic-bezier(.36,.07,.19,.97) both; }
+@keyframes shake {
+    10%, 90% { transform: translateX(-1px); }
+    20%, 80% { transform: translateX(2px); }
+    30%, 50%, 70% { transform: translateX(-4px); }
+    40%, 60% { transform: translateX(4px); }
+}
+
+/* Hint */
+.hint {
+    color: #ffffff;
+    font-size: .85rem;
+    margin-top: .25rem;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+    .login-card { margin: 0 auto; }
+}
+
+/* Alertas de estado, usando paleta del index.css */
+.alert {
+    margin-top: 8px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    font-weight: 600;
+    border: 1px solid transparent;
+    display: none;
+}
+.alert--show { display: block; animation: fadeIn .25s ease-out both; }
+.alert--success {
+    background: rgba(16, 185, 129, 0.15); /* var(--success) */
+    border-color: rgba(16, 185, 129, 0.35);
+    color: #10b981;
+}
+.alert--error {
+    background: rgba(239, 68, 68, 0.15); /* var(--danger) */
+    border-color: rgba(239, 68, 68, 0.35);
+    color: #ef4444;
+}
+@keyframes fadeIn { from { opacity: 0 } to { opacity: 1 } }

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DENTALIST | SaaS de Gestión Web y Citas Autogestionadas</title>
+    <meta name="description"
+        content="DENTALIST: plataforma 24/7 para clínicas dentales. Autogestión de citas, recordatorios y sitio web personalizado para minimizar no-shows y liberar tiempo del personal." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css" />
+    <script src="index.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="logo" aria-label="DENTALIST - Inicio">
+                <img src="img/logo.png" class="logo__img" alt="Logo DENTALIST" width="28" height="28" decoding="async" />
+                
+            </a>
+
+            <nav class="nav" aria-label="Navegación principal">
+                <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+                <ul id="nav-menu" class="nav__menu">
+                    <li><a href="#beneficios">Beneficios</a></li>
+                    <li><a href="#como-funciona">Cómo funciona</a></li>
+                    <li><a href="#precios">Precios</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="/login.html" class="btn btn--small btn--outline">Ingresar</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero__inner">
+            <div class="hero__copy">
+                <h1>SaaS para clínicas odontológicas que minimiza no-shows</h1>
+                <p class="hero__subtitle">
+                    Plataforma de gestión web y <strong>citas autogestionadas 24/7</strong> para especialistas y
+                    pacientes.
+                    Reduce ausencias, aumenta ocupación y libera tiempo del personal.
+                </p>
+                <div class="hero__actions">
+                    <a href="#contacto" class="btn btn--primary" id="cta-demo">Solicitar demo</a>
+                    <a href="#beneficios" class="btn btn--ghost">Explorar la plataforma</a>
+                </div>
+                <ul class="hero__bullets" role="list">
+                    <li>
+                        <span class="icon">⏱️</span>
+                        <span>Automatización 24/7 y autogestión del paciente</span>
+                    </li>
+                    <li>
+                        <span class="icon">📆</span>
+                        <span>Recordatorios y confirmaciones inteligentes</span>
+                    </li>
+                    <li>
+                        <span class="icon">📈</span>
+                        <span>Aumento de la tasa de ocupación</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="hero__card" aria-label="Resumen de impacto">
+                <div class="metric">
+                    <span class="metric__label">Reducción de no‑shows</span>
+                    <span class="metric__value">30‑50%</span>
+                </div>
+                <div class="metric">
+                    <span class="metric__label">Ocupación</span>
+                    <span class="metric__value">+15‑25%</span>
+                </div>
+                <div class="metric">
+                    <span class="metric__label">Tiempo del personal</span>
+                    <span class="metric__value">2‑4 h/día liberadas</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios" class="section">
+        <div class="container">
+            <h2>Beneficios clave</h2>
+            <p class="section__lead">La plataforma digital completa para tu clínica dental, activa 24/7.</p>
+            <div class="grid">
+                <article class="card">
+                    <div class="card__icon">🌐</div>
+                    <h3>Sitio web personalizado 24/7</h3>
+                    <p>Tu vitrina digital siempre activa, optimizada para conversiones y autogestión.</p>
+                </article>
+                <article class="card">
+                    <div class="card__icon">🗓️</div>
+                    <h3>Autogestión de citas</h3>
+                    <p>Agenda online que permite reservar, confirmar y reprogramar sin llamar.</p>
+                </article>
+                <article class="card">
+                    <div class="card__icon">🔔</div>
+                    <h3>Recordatorios inteligentes</h3>
+                    <p>Confirmaciones por email/WhatsApp/SMS para reducir ausencias (no‑shows).</p>
+                </article>
+                <article class="card">
+                    <div class="card__icon">👩‍⚕️</div>
+                    <h3>Calendarios por especialista</h3>
+                    <p>Disponibilidades, bloqueos y reglas por profesional y tipo de tratamiento.</p>
+                </article>
+                <article class="card">
+                    <div class="card__icon">⚙️</div>
+                    <h3>Automatización operativa</h3>
+                    <p>Flujos automáticos que liberan al equipo para enfocarse en la atención clínica.</p>
+                </article>
+                <article class="card">
+                    <div class="card__icon">📊</div>
+                    <h3>Reportes y analítica</h3>
+                    <p>Métricas de ocupación, origen de citas y efectividad de recordatorios.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="como-funciona" class="section section--alt">
+        <div class="container">
+            <h2>Cómo funciona</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step__icon">1️⃣</div>
+                    <h3>Publica tu web</h3>
+                    <p>Configuramos tu sitio en DENTALIST con branding y especialistas.</p>
+                </div>
+                <div class="step">
+                    <div class="step__icon">2️⃣</div>
+                    <h3>Abre agenda</h3>
+                    <p>Disponibilidades por profesional, tipos de cita y reglas de confirmación.</p>
+                </div>
+                <div class="step">
+                    <div class="step__icon">3️⃣</div>
+                    <h3>Autogestión</h3>
+                    <p>Pacientes reservan, confirman y reprograman 24/7 desde tu web.</p>
+                </div>
+                <div class="step">
+                    <div class="step__icon">4️⃣</div>
+                    <h3>Automatiza</h3>
+                    <p>Recordatorios, seguimiento y reportes para minimizar no‑shows.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="precios" class="section">
+        <div class="container">
+            <div class="pricing__header">
+                <h2>Planes y precios</h2>
+                <div class="toggle">
+                    <span>Mensual</span>
+                    <label class="switch">
+                        <input type="checkbox" id="toggle-precios" aria-label="Pagar anual con descuento" />
+                        <span class="slider"></span>
+                    </label>
+                    <span>Anual <small class="badge">-15%</small></span>
+                </div>
+            </div>
+
+            <div class="pricing">
+                <article class="price-card">
+                    <h3>Starter Clínica</h3>
+                    <p class="price-card__subtitle">Para clínicas con 1-5 especialistas</p>
+                    <div class="price-card__price" data-monthly="USD 30" data-yearly="USD 300">
+                        USD 79
+                        <span class="price-card__period">/mes</span>
+                    </div>
+                    <ul class="price-card__features">
+                        <li>Web personalizada 24/7</li>
+                        <li>Agenda y autogestión de citas</li>
+                        <li>Recordatorios email/WhatsApp</li>
+                        <li>Reportes básicos</li>
+                        <li>Soporte por chat</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn--primary btn--full">Empezar con Starter</a>
+                </article>
+
+                <article class="price-card price-card--highlight">
+                    <div class="badge badge--primary">Recomendado</div>
+                    <h3>Pro Multiespecialidad</h3>
+                    <p class="price-card__subtitle">Para 6+ especialistas y varias sedes</p>
+                    <div class="price-card__price" data-monthly="USD 40" data-yearly="USD 320">
+                        USD 149
+                        <span class="price-card__period">/mes</span>
+                    </div>
+                    <ul class="price-card__features">
+                        <li>Todo en Starter</li>
+                        <li>Reglas avanzadas por especialista</li>
+                        <li>Integraciones y API</li>
+                        <li>Reportes avanzados</li>
+                        <li>Soporte prioritario</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn--primary btn--full">Escalar con Pro</a>
+                </article>
+            </div>
+            <p class="pricing__note">Precios en USD. Facturación mensual o anual con descuento.</p>
+        </div>
+    </section>
+
+    <section id="testimonios" class="section section--alt">
+        <div class="container">
+            <h2>Lo que dicen las clínicas</h2>
+            <div class="testimonials">
+                <blockquote class="testimonial">
+                    “Reducimos los no‑shows en un 40% y el equipo dejó de hacer llamadas de confirmación. DENTALIST nos
+                    permitió enfocarnos en la atención clínica.”
+                    <footer>— Clínica Sonrisa Perfecta</footer>
+                </blockquote>
+                <blockquote class="testimonial">
+                    “La autogestión 24/7 incrementó la ocupación y mejoró la experiencia del paciente. La plataforma es
+                    clara y potente.”
+                    <footer>— Centro Dental Avanzado</footer>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="section">
+        <div class="container">
+            <h2>Preguntas frecuentes</h2>
+            <div class="faq">
+                <details>
+                    <summary>¿Cómo reduce los no‑shows?</summary>
+                    <p>Con confirmaciones y recordatorios automáticos, además de permitir reprogramar fácilmente desde
+                        la web.</p>
+                </details>
+                <details>
+                    <summary>¿Qué se necesita para empezar?</summary>
+                    <p>Tu branding, lista de especialistas y horarios. Configuramos el sitio y abres la agenda.</p>
+                </details>
+                <details>
+                    <summary>¿Se integra con WhatsApp, email y SMS?</summary>
+                    <p>Sí. La plataforma usa los canales de comunicación preferidos para confirmar y recordar citas.</p>
+                </details>
+                <details>
+                    <summary>¿Puedo tener varias sedes?</summary>
+                    <p>Claro. Gestiona sedes, especialistas y reglas por ubicación dentro del plan Pro.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="section cta">
+        <div class="container">
+            <div class="cta__content">
+                <h2>Solicita una demo</h2>
+                <p class="section__lead">Descubre cómo DENTALIST aumenta la ocupación y libera tiempo del personal.</p>
+                <form id="demo-form" class="form" aria-label="Formulario de solicitud de demo">
+                    <div class="form__row">
+                        <div class="form__field">
+                            <label for="clinic">Nombre de la clínica</label>
+                            <input id="clinic" name="clinic" type="text" placeholder="Clínica Dental Ejemplo"
+                                required />
+                        </div>
+                        <div class="form__field">
+                            <label for="email">Email</label>
+                            <input id="email" name="email" type="email" placeholder="contacto@clinica.com" required />
+                        </div>
+                    </div>
+                    <div class="form__row">
+                        <div class="form__field">
+                            <label for="phone">Teléfono</label>
+                            <input id="phone" name="phone" type="tel" placeholder="+593 9 9999 9999" />
+                        </div>
+                        <div class="form__field">
+                            <label for="size">Tamaño</label>
+                            <select id="size" name="size">
+                                <option value="1-5">1-5 especialistas</option>
+                                <option value="6-10">6-10 especialistas</option>
+                                <option value="11+">11+ especialistas</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form__field">
+                        <label for="message">Objetivo principal</label>
+                        <textarea id="message" name="message" rows="3"
+                            placeholder="Reducir no-shows, abrir agenda online, etc."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary">Agendar demo</button>
+                    <p id="form-status" class="form__status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <span class="logo__mark">🦷</span>
+                <span class="logo__text">DENTALIST</span>
+            </div>
+            <ul class="footer__links">
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#como-funciona">Cómo funciona</a></li>
+                <li><a href="#precios">Precios</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <p class="footer__copy">© <span id="year"></span> DENTALIST. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
